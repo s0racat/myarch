@@ -29,7 +29,7 @@ exfatprogs
 f2fs-tools
 fatresize
 fsarchiver
-gnu-netcat
+openbsd-netcat
 gpart
 gpm
 gptfdisk
@@ -190,9 +190,7 @@ intel-gpu-tools
 # locking
 i3lock
 
-# gtk,icon theme
-arc-gtk-theme
-arc-icon-theme
+
 
 chntpw
 memtest86+-efi
